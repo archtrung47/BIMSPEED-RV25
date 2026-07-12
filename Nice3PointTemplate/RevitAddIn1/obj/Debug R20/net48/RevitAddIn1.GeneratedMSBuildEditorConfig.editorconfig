@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = RevitAddIn1
+build_property.ProjectDir = E:\REVIT API\02 REVIT API 2026\BIMSPEED-RV25\RevitAddinFromNice3PointTemplate\RevitAddIn1\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

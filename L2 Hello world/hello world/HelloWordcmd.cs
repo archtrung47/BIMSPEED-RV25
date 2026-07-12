@@ -15,8 +15,11 @@ namespace hello_world
     {
         public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
         {
-            string a = null;
-            var b = a.ToList();
+
+           // var a = 1 + 1;
+
+            //string a = null;
+            //var b = a.ToList();
 
             MessageBox.Show(messageBoxText: "hello world, I'm leaning Revit API 2025", "revitn api", MessageBoxButton.OK,
                 icon: MessageBoxImage.Information);

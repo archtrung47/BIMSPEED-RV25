@@ -1,0 +1,146 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETFramework,Version=v4.8": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    ".NETFramework,Version=v4.8": [
+      "CommunityToolkit.Mvvm >= 8.*",
+      "Nice3point.Revit.Api.RevitAPI >= 2020.*",
+      "Nice3point.Revit.Api.RevitAPIUI >= 2020.*",
+      "Nice3point.Revit.Build.Tasks >= 1.*",
+      "Nice3point.Revit.Extensions >= 2020.*",
+      "Nice3point.Revit.Toolkit >= 2020.*"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\pc\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\REVIT API\\02 REVIT API 2026\\BIMSPEED-RV25\\RevitAddinFromNice3PointTemplate\\RevitAddIn1\\RevitAddIn1.csproj",
+      "projectName": "RevitAddIn1",
+      "projectPath": "E:\\REVIT API\\02 REVIT API 2026\\BIMSPEED-RV25\\RevitAddinFromNice3PointTemplate\\RevitAddIn1\\RevitAddIn1.csproj",
+      "packagesPath": "C:\\Users\\pc\\.nuget\\packages\\",
+      "outputPath": "E:\\REVIT API\\02 REVIT API 2026\\BIMSPEED-RV25\\RevitAddinFromNice3PointTemplate\\RevitAddIn1\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\pc\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net48"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {}
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net48": {
+        "targetAlias": "net48",
+        "dependencies": {
+          "CommunityToolkit.Mvvm": {
+            "target": "Package",
+            "version": "[8.*, )"
+          },
+          "Nice3point.Revit.Api.RevitAPI": {
+            "target": "Package",
+            "version": "[2020.*, )"
+          },
+          "Nice3point.Revit.Api.RevitAPIUI": {
+            "target": "Package",
+            "version": "[2020.*, )"
+          },
+          "Nice3point.Revit.Build.Tasks": {
+            "target": "Package",
+            "version": "[1.*, )"
+          },
+          "Nice3point.Revit.Extensions": {
+            "target": "Package",
+            "version": "[2020.*, )"
+          },
+          "Nice3point.Revit.Toolkit": {
+            "target": "Package",
+            "version": "[2020.*, )"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Nice3point.Revit.Build.Tasks. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Nice3point.Revit.Build.Tasks",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Nice3point.Revit.Api.RevitAPIUI. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Nice3point.Revit.Api.RevitAPIUI",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Nice3point.Revit.Toolkit. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Nice3point.Revit.Toolkit",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Nice3point.Revit.Api.RevitAPI. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Nice3point.Revit.Api.RevitAPI",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Nice3point.Revit.Extensions. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "Nice3point.Revit.Extensions",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package CommunityToolkit.Mvvm. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "libraryId": "CommunityToolkit.Mvvm",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8"
+      ]
+    }
+  ]
+}
